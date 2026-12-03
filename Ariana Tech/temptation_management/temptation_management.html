@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مدیریت وسوسه | راه نو</title>
+  <link rel="stylesheet" href="temptation_management.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- منوی کناری (مشترک) -->
+  <aside class="sidebar">
+    <a class="logo" href="../Home%20Page/index.html">
+      <img src="../assets/images/logo (2).png" alt="لوگوی راه نو">
+    </a>
+
+    <nav class="menu">
+        <a href="../Home%20Page/index.html">
+          <img src="../assets/icons/ui/dashboard.svg" alt=""><span>داشبورد</span></a>
+        <a href="../plan_management/plan_management.html">
+          <img src="../assets/icons/ui/planning.svg" alt=""><span>برنامه‌ریزی</span></a>
+        <a href="../mood_tracking/mood_tracking.html">
+          <img src="../assets/icons/ui/mood.svg" alt=""><span>وضعیت روحی</span></a>
+        <a class="active" aria-current="page" href="../temptation_management/temptation_management.html">
+          <img src="../assets/icons/ui/urge-management.svg" alt=""><span>مدیریت وسوسه</span></a>
+        <a href="../notes/notes.html">
+          <img src="../assets/icons/ui/journal.svg" alt=""><span>دفترچه خاطرات</span></a>
+        <a href="../About%20Page/index.html">
+          <img src="../assets/icons/ui/about.svg" alt=""><span>درباره ما</span></a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <a href="#"><img src="../assets/icons/ui/settings.svg" alt=""><span>تنظیمات</span></a>
+    </div>
+  </aside>
+
+  <!-- بخش اصلی -->
+  <main class="main">
+
+    <!-- هدر (مشترک) -->
+    <header class="topbar">
+      <div class="search">
+        <img src="../assets/icons/ui/search.svg" alt="">
+        <input type="search" placeholder="جستجو در سامانه..." aria-label="جستجو">
+      </div>
+      <div class="user">
+        <a class="icon-btn" href="#" aria-label="اعلان‌ها"><img src="../assets/icons/ui/bell.svg" alt=""></a>
+        <img class="avatar" src="../assets/icons/ui/user.svg" alt="">
+        <span>امیرمحمد کرمانی</span>
+        <a class="btn btn-soft btn-sm" href="../pages/login.html">ورود</a>
+        <a class="btn btn-primary btn-sm" href="../pages/create-account.html">ثبت‌نام</a>
+      </div>
+    </header>
+
+    <div class="page-title">
+      <h1><img src="../assets/icons/ui/urge-management.svg" alt="">مدیریت وسوسه و موقعیت‌های پرخطر</h1>
+    </div>
+
+    <!-- هشدار لحظه وسوسه -->
+    <section class="alert">
+      <span class="alert-icon"><img src="../assets/icons/ui/exclamation.svg" alt=""></span>
+      <div>
+        <h3>در لحظه وسوسه هستی؟</h3>
+        <p>با چند نفس عمیق، آرام شو و به خودت وقت بده.</p>
+      </div>
+    </section>
+
+    <a class="btn btn-primary btn-block report" href="#"><img class="btn-icon" src="../assets/icons/ui/plus.svg" alt="">ثبت گزارش وسوسه</a>
+
+    <div class="urge-layout">
+
+      <section class="card">
+        <h3>شدت این هفته</h3>
+        <div class="ring p40">
+          <div class="ring-inner"><b>۴۰٪</b><span>میانگین شدت</span></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h3>الگوهای تکرار شونده</h3>
+        <div class="bars">
+            <div class="col"><span class="b" style="height:55%"></span><small>شنبه</small></div>
+            <div class="col"><span class="b" style="height:80%"></span><small>یکشنبه</small></div>
+            <div class="col"><span class="b" style="height:48%"></span><small>دوشنبه</small></div>
+            <div class="col"><span class="b" style="height:85%"></span><small>سه‌شنبه</small></div>
+            <div class="col"><span class="b" style="height:62%"></span><small>چهارشنبه</small></div>
+            <div class="col"><span class="b" style="height:40%"></span><small>پنجشنبه</small></div>
+            <div class="col"><span class="b" style="height:70%"></span><small>جمعه</small></div>
+        </div>
+      </section>
+
+    </div>
+
+    <div class="urge-layout second">
+
+      <section class="card">
+        <h3>موقعیت‌های پرتکرار</h3>
+        <div class="trigger"><span>تنهایی</span><div class="bar"><span style="width:80%"></span></div></div>
+        <div class="trigger"><span>استرس</span><div class="bar"><span style="width:60%"></span></div></div>
+        <div class="trigger"><span>خستگی</span><div class="bar"><span style="width:45%"></span></div></div>
+        <p class="small">این موارد نمونه‌اند و باید با اطلاعات واقعی جایگزین شوند.</p>
+      </section>
+
+      <section class="card tips">
+        <img src="../assets/images/plant.png" alt="">
+        <div>
+          <h3>راهکارهای پیشنهادی</h3>
+          <ol>
+            <li><b>مکث کن و نفس عمیق بکش.</b> قبل از هر تصمیمی کمی به خودت زمان بده.</li>
+            <li><b>محیطت را عوض کن.</b> از موقعیت فعلی فاصله بگیر و چند دقیقه قدم بزن.</li>
+            <li><b>حواست را به یک کار مفید بده.</b> آب بنوش، میزت را مرتب کن یا به دوستت زنگ بزن.</li>
+          </ol>
+          <p class="small">در شرایط اضطراری، با یک دوست مورد اعتماد صحبت کن.</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+</body>
+</html>

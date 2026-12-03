@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>وضعیت روحی | راه نو</title>
+  <link rel="stylesheet" href="mood_tracking.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- منوی کناری (مشترک) -->
+  <aside class="sidebar">
+    <a class="logo" href="../Home%20Page/index.html">
+      <img src="../assets/images/logo (2).png" alt="لوگوی راه نو">
+    </a>
+
+    <nav class="menu">
+        <a href="../Home%20Page/index.html">
+          <img src="../assets/icons/ui/dashboard.svg" alt=""><span>داشبورد</span></a>
+        <a href="../plan_management/plan_management.html">
+          <img src="../assets/icons/ui/planning.svg" alt=""><span>برنامه‌ریزی</span></a>
+        <a class="active" aria-current="page" href="../mood_tracking/mood_tracking.html">
+          <img src="../assets/icons/ui/mood.svg" alt=""><span>وضعیت روحی</span></a>
+        <a href="../temptation_management/temptation_management.html">
+          <img src="../assets/icons/ui/urge-management.svg" alt=""><span>مدیریت وسوسه</span></a>
+        <a href="../notes/notes.html">
+          <img src="../assets/icons/ui/journal.svg" alt=""><span>دفترچه خاطرات</span></a>
+        <a href="../About%20Page/index.html">
+          <img src="../assets/icons/ui/about.svg" alt=""><span>درباره ما</span></a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <a href="#"><img src="../assets/icons/ui/settings.svg" alt=""><span>تنظیمات</span></a>
+    </div>
+  </aside>
+
+  <!-- بخش اصلی -->
+  <main class="main">
+
+    <!-- هدر (مشترک) -->
+    <header class="topbar">
+      <div class="search">
+        <img src="../assets/icons/ui/search.svg" alt="">
+        <input type="search" placeholder="جستجو در سامانه..." aria-label="جستجو">
+      </div>
+      <div class="user">
+        <a class="icon-btn" href="#" aria-label="اعلان‌ها"><img src="../assets/icons/ui/bell.svg" alt=""></a>
+        <img class="avatar" src="../assets/icons/ui/user.svg" alt="">
+        <span>امیرمحمد کرمانی</span>
+        <a class="btn btn-soft btn-sm" href="../pages/login.html">ورود</a>
+        <a class="btn btn-primary btn-sm" href="../pages/create-account.html">ثبت‌نام</a>
+      </div>
+    </header>
+
+    <div class="page-title">
+      <h1><img src="../assets/icons/ui/mood.svg" alt="">ثبت وضعیت روحی و جسمی</h1>
+    </div>
+
+    <div class="mood-layout">
+
+      <!-- ستون راست: نمودارها -->
+      <div class="stack">
+        <section class="card">
+          <h3>نمودار وضعیت روحی در هفته گذشته</h3>
+          <svg class="chart" viewBox="0 0 420 160" role="img" aria-label="نمودار وضعیت روحی هفته گذشته">
+            <defs>
+              <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#4f46e5" stop-opacity=".28"/>
+                <stop offset="1" stop-color="#12b5a6" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <polygon points="390,150 390,66 330,74 270,58 210,68 150,54 90,38 30,51 30,150" fill="url(#fill)"/>
+            <polyline points="390,66 330,74 270,58 210,68 150,54 90,38 30,51" fill="none" stroke="#4f46e5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+          <circle cx="390" cy="66" r="5" fill="#fff" stroke="#4f46e5" stroke-width="3"/>
+          <circle cx="330" cy="74" r="5" fill="#fff" stroke="#4f46e5" stroke-width="3"/>
+          <circle cx="270" cy="58" r="5" fill="#fff" stroke="#4f46e5" stroke-width="3"/>
+          <circle cx="210" cy="68" r="5" fill="#fff" stroke="#4f46e5" stroke-width="3"/>
+          <circle cx="150" cy="54" r="5" fill="#fff" stroke="#4f46e5" stroke-width="3"/>
+          <circle cx="90" cy="38" r="5" fill="#fff" stroke="#4f46e5" stroke-width="3"/>
+          <circle cx="30" cy="51" r="5" fill="#fff" stroke="#4f46e5" stroke-width="3"/>
+            <rect x="72" y="4" width="36" height="22" rx="11" fill="#4f46e5"/>
+            <text x="90" y="19" text-anchor="middle" font-size="12" fill="#fff" style="font-family: semibold">۸۵</text>
+          </svg>
+          <div class="chart-days">
+          <span>شنبه</span>
+          <span>یکشنبه</span>
+          <span>دوشنبه</span>
+          <span>سه‌شنبه</span>
+          <span>چهارشنبه</span>
+          <span>پنجشنبه</span>
+          <span>جمعه</span>
+          </div>
+        </section>
+
+        <section class="card">
+          <h3>وضعیت کلی این هفته</h3>
+          <div class="ring p72">
+            <div class="ring-inner"><b>۷۲٪</b></div>
+          </div>
+          <ul class="legend">
+            <li><i style="background:#12b5a6"></i>مثبت</li>
+            <li><i style="background:#f6a623"></i>متوسط</li>
+            <li><i style="background:#f0506e"></i>منفی</li>
+          </ul>
+        </section>
+      </div>
+
+      <!-- ستون چپ: ثبت حال امروز -->
+      <section class="card">
+        <h3>حال امروز من چطور است؟</h3>
+        <div class="faces">
+          <label class="face-item">
+            <input type="radio" name="mood">
+            <span class="face"><img src="../assets/icons/ui/mood-1.svg" alt=""></span>
+            <em>خیلی بد</em>
+          </label>
+          <label class="face-item">
+            <input type="radio" name="mood">
+            <span class="face"><img src="../assets/icons/ui/mood-2.svg" alt=""></span>
+            <em>بد</em>
+          </label>
+          <label class="face-item">
+            <input type="radio" name="mood">
+            <span class="face"><img src="../assets/icons/ui/mood-3.svg" alt=""></span>
+            <em>معمولی</em>
+          </label>
+          <label class="face-item">
+            <input type="radio" name="mood" checked>
+            <span class="face"><img src="../assets/icons/ui/mood-4.svg" alt=""></span>
+            <em>خوب</em>
+          </label>
+          <label class="face-item">
+            <input type="radio" name="mood">
+            <span class="face"><img src="../assets/icons/ui/mood-5.svg" alt=""></span>
+            <em>عالی</em>
+          </label>
+        </div>
+
+        <h3 class="sub">جزئیات بیشتر</h3>
+        <div class="details">
+          <div class="detail"><span class="d-icon" style="background:#ffe7ec"><img src="../assets/icons/ui/heart.svg" alt=""></span><small>میزان استرس</small><b>۶ از ۱۰</b></div>
+          <div class="detail"><span class="d-icon" style="background:#dcf5f1"><img src="../assets/icons/ui/energy.svg" alt=""></span><small>سطح انرژی</small><b>۷ از ۱۰</b></div>
+          <div class="detail"><span class="d-icon" style="background:#e8e7fd"><img src="../assets/icons/ui/sleep.svg" alt=""></span><small>کیفیت خواب</small><b>۸ از ۱۰</b></div>
+        </div>
+
+        <label class="note-label" for="note">یادداشت (اختیاری)</label>
+        <textarea id="note" rows="3" placeholder="اگر دوست داری درباره حالت بنویس..."></textarea>
+
+        <button class="btn btn-primary" type="button">ذخیره اطلاعات</button>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+</body>
+</html>

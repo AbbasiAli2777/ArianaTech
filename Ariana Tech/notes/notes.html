@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>دفترچه خاطرات | راه نو</title>
+  <link rel="stylesheet" href="notes.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- منوی کناری (مشترک) -->
+  <aside class="sidebar">
+    <a class="logo" href="../Home%20Page/index.html">
+      <img src="../assets/images/logo (2).png" alt="لوگوی راه نو">
+    </a>
+
+    <nav class="menu">
+        <a href="../Home%20Page/index.html">
+          <img src="../assets/icons/ui/dashboard.svg" alt=""><span>داشبورد</span></a>
+        <a href="../plan_management/plan_management.html">
+          <img src="../assets/icons/ui/planning.svg" alt=""><span>برنامه‌ریزی</span></a>
+        <a href="../mood_tracking/mood_tracking.html">
+          <img src="../assets/icons/ui/mood.svg" alt=""><span>وضعیت روحی</span></a>
+        <a href="../temptation_management/temptation_management.html">
+          <img src="../assets/icons/ui/urge-management.svg" alt=""><span>مدیریت وسوسه</span></a>
+        <a class="active" aria-current="page" href="../notes/notes.html">
+          <img src="../assets/icons/ui/journal.svg" alt=""><span>دفترچه خاطرات</span></a>
+        <a href="../About%20Page/index.html">
+          <img src="../assets/icons/ui/about.svg" alt=""><span>درباره ما</span></a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <a href="#"><img src="../assets/icons/ui/settings.svg" alt=""><span>تنظیمات</span></a>
+    </div>
+  </aside>
+
+  <!-- بخش اصلی -->
+  <main class="main">
+
+    <!-- هدر (مشترک) -->
+    <header class="topbar">
+      <div class="search">
+        <img src="../assets/icons/ui/search.svg" alt="">
+        <input type="search" placeholder="جستجو در سامانه..." aria-label="جستجو">
+      </div>
+      <div class="user">
+        <a class="icon-btn" href="#" aria-label="اعلان‌ها"><img src="../assets/icons/ui/bell.svg" alt=""></a>
+        <img class="avatar" src="../assets/icons/ui/user.svg" alt="">
+        <span>امیرمحمد کرمانی</span>
+        <a class="btn btn-soft btn-sm" href="../pages/login.html">ورود</a>
+        <a class="btn btn-primary btn-sm" href="../pages/create-account.html">ثبت‌نام</a>
+      </div>
+    </header>
+
+    <div class="page-title">
+      <h1><img src="../assets/icons/ui/journal.svg" alt="">دفترچه خاطرات</h1>
+    </div>
+
+    <div class="notes-top">
+      <div class="search wide">
+        <img src="../assets/icons/ui/search.svg" alt="">
+        <input type="search" placeholder="جستجو در یادداشت‌ها..." aria-label="جستجو در یادداشت‌ها">
+      </div>
+      <a class="btn btn-primary" href="#"><img class="btn-icon" src="../assets/icons/ui/plus.svg" alt="">یادداشت جدید</a>
+    </div>
+
+    <div class="notes-layout">
+
+      <!-- لیست یادداشت‌ها -->
+      <div class="stack">
+        <article class="card note">
+          <header><span class="note-emoji"><img src="../assets/icons/ui/mood-4.svg" alt=""></span><time>آبان ۱۴۰۴</time></header>
+          <p>امروز توانستم یک موقعیت سخت را مدیریت کنم. با آرامش و برنامه‌ریزی از پس وسوسه‌ام برآمدم.</p>
+          <img class="note-img" src="../assets/images/hero.png" alt="">
+          <div class="tags">
+            <span class="tag">موفقیت</span>
+            <span class="tag">اعتماد به نفس</span>
+          </div>
+        </article>
+        <article class="card note">
+          <header><span class="note-emoji"><img src="../assets/icons/ui/sprout.svg" alt=""></span><time>آبان ۱۴۰۴</time></header>
+          <p>بعد از مدتی دوباره صبح زود بیدار شدم و پیاده‌روی کردم. حس سبکی عجیبی داشتم.</p>
+          <div class="tags">
+            <span class="tag">احساسات</span>
+            <span class="tag">ورزش</span>
+          </div>
+        </article>
+        <article class="card note">
+          <header><span class="note-emoji"><img src="../assets/icons/ui/target.svg" alt=""></span><time>آبان ۱۴۰۴</time></header>
+          <p>هدفم این هفته این است که هر شب قبل از خواب، سه چیز خوب روزم را بنویسم.</p>
+          <div class="tags">
+            <span class="tag">هدف</span>
+          </div>
+        </article>
+
+        <nav class="pager" aria-label="صفحه‌بندی">
+          <a href="#" aria-label="صفحه قبل"><img src="../assets/icons/ui/chevron-right.svg" alt=""></a>
+          <a class="current" href="#">۱</a>
+          <a href="#">۲</a>
+          <a href="#" aria-label="صفحه بعد"><img src="../assets/icons/ui/chevron-left.svg" alt=""></a>
+        </nav>
+      </div>
+
+      <!-- دسته‌بندی‌ها -->
+      <aside class="card cats">
+        <h3>دسته‌بندی‌ها</h3>
+        <a class="cat active" href="#"><span>همه</span><b>۱۲</b></a>
+        <a class="cat" href="#"><span>موفقیت‌ها</span><b>۵</b></a>
+        <a class="cat" href="#"><span>احساسات</span><b>۴</b></a>
+        <a class="cat" href="#"><span>اهداف</span><b>۳</b></a>
+      </aside>
+
+    </div>
+  </main>
+</div>
+
+</body>
+</html>

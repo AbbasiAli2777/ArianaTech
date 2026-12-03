@@ -1,0 +1,352 @@
+/* صفحه تأیید کد - هماهنگ با استایل اصلی پروژه */
+
+/* پس‌زمینه */
+.verify-page {
+  min-height: 100vh;
+  padding: 35px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.verify-decoration {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  animation: verify-float 7s ease-in-out infinite;
+}
+
+.decoration-one {
+  width: 280px;
+  height: 280px;
+  top: -90px;
+  right: -65px;
+  background: rgba(79, 70, 229, 0.10);
+}
+
+.decoration-two {
+  width: 220px;
+  height: 220px;
+  bottom: -75px;
+  left: -45px;
+  background: rgba(124, 92, 240, 0.11);
+  animation-delay: 1.5s;
+}
+
+.decoration-three {
+  width: 14px;
+  height: 14px;
+  top: 24%;
+  left: 18%;
+  background: #8b7cf2;
+  box-shadow: 0 0 0 8px rgba(139, 124, 242, 0.12);
+  animation-delay: 0.8s;
+}
+
+/* کارت اصلی */
+.verify-card {
+  width: 100%;
+  max-width: 450px;
+  padding: 30px 34px 27px;
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e1e4f5;
+  border-radius: 26px;
+  box-shadow: 0 18px 55px rgba(54, 58, 140, 0.13);
+  animation: verify-appear 0.65s ease both;
+}
+
+.verify-brand {
+  justify-content: center;
+  margin-bottom: 5px;
+}
+
+.verify-brand h2 {
+  font-size: 21px;
+}
+
+/* تصویرسازی ساخته‌شده با CSS */
+.verify-art {
+  width: 116px;
+  height: 116px;
+  margin: 12px auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.art-orbit {
+  position: absolute;
+  border: 1.5px dashed #bcb3f7;
+  border-radius: 50%;
+}
+
+.orbit-one {
+  inset: 1px;
+  animation: verify-spin 14s linear infinite;
+}
+
+.orbit-two {
+  inset: 12px;
+  border-style: solid;
+  border-color: #e7e4ff;
+  animation: verify-spin 10s linear infinite reverse;
+}
+
+.art-center {
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 23px;
+  color: #fff;
+  font-family: bold;
+  font-size: 28px;
+  letter-spacing: 4px;
+  padding-left: 4px;
+  background: linear-gradient(135deg, #4f46e5, #8b70f3);
+  box-shadow: 0 12px 25px rgba(79, 70, 229, 0.28);
+  transform: rotate(-8deg);
+  animation: verify-pulse 2.4s ease-in-out infinite;
+}
+
+.art-dot {
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #47c5b2;
+}
+
+.dot-a {
+  top: 12px;
+  right: 10px;
+}
+
+.dot-b {
+  bottom: 11px;
+  left: 9px;
+  background: #f0ad62;
+}
+
+.verify-card h1 {
+  margin-bottom: 6px;
+  font-size: 25px;
+}
+
+.verify-intro {
+  color: #6a6f9a;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.phone-number {
+  display: inline-block;
+  padding: 7px 17px;
+  margin-bottom: 22px;
+  border: 1px solid #e4e0ff;
+  border-radius: 10px;
+  color: #4f46e5;
+  background: #f0efff;
+  font-family: semibold;
+  font-size: 14px;
+}
+
+/* ورودی */
+#verify-form {
+  text-align: right;
+}
+
+#verify-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-family: semibold;
+  font-size: 13px;
+}
+
+.verify-input {
+  width: 100%;
+  height: 58px;
+  padding: 0 12px 0 0;
+  border: 1px solid #e1e4f5;
+  border-radius: 14px;
+  outline: 0;
+  background: #f6f7ff;
+  text-align: center;
+  direction: ltr;
+  letter-spacing: 15px;
+  font-family: bold;
+  font-size: 23px;
+  color: #4f46e5;
+  transition: 0.25s;
+}
+
+.verify-input::placeholder {
+  color: #c4c5dc;
+}
+
+.verify-input:focus {
+  border-color: #7c5cf0;
+  background: #fff;
+  box-shadow: 0 0 0 4px #e8e7fd;
+}
+
+.verify-message {
+  min-height: 22px;
+  margin-top: 5px;
+  color: #e05268;
+  font-size: 12px;
+}
+
+.verify-button {
+  height: 49px;
+  margin-top: 3px;
+  transition: 0.25s;
+}
+
+.verify-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 13px 24px rgba(79, 70, 229, 0.32);
+}
+
+/* تایمر */
+.timer-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  margin: 22px 0 17px;
+  padding: 12px;
+  border-radius: 16px;
+  background: #f8f8ff;
+}
+
+.timer-ring {
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  border-radius: 50%;
+  background: conic-gradient(#6c5ce7 100%, #e7e5fa 0);
+  transition: background 0.3s linear;
+}
+
+.timer-ring::before {
+  content: "";
+  width: 48px;
+  height: 48px;
+  position: absolute;
+  border-radius: 50%;
+  background: #f8f8ff;
+}
+
+.timer-ring span {
+  position: relative;
+  direction: ltr;
+  color: #4f46e5;
+  font-family: semibold;
+  font-size: 13px;
+}
+
+.timer-copy {
+  text-align: right;
+}
+
+.timer-copy strong {
+  color: #30345f;
+  font-family: semibold;
+  font-size: 13px;
+}
+
+.timer-copy p {
+  margin-top: 3px;
+  color: #898ba8;
+  font-size: 11px;
+}
+
+/* ارسال مجدد و بازگشت */
+.resend-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  color: #8588a5;
+  font-size: 12px;
+}
+
+.resend-row button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #4f46e5;
+  font-family: semibold;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.resend-row button:disabled {
+  color: #b7b8ca;
+  cursor: not-allowed;
+}
+
+.verify-back {
+  display: inline-block;
+  margin-top: 19px;
+  color: #777b9c;
+  font-size: 12px;
+}
+
+.verify-back:hover {
+  color: #4f46e5;
+}
+
+/* حرکت‌ها */
+@keyframes verify-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes verify-pulse {
+  0%, 100% { transform: rotate(-8deg) scale(1); }
+  50% { transform: rotate(-8deg) scale(1.07); }
+}
+
+@keyframes verify-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-16px); }
+}
+
+@keyframes verify-appear {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* موبایل */
+@media (max-width: 500px) {
+  .verify-page {
+    padding: 20px 13px;
+  }
+
+  .verify-card {
+    padding: 25px 20px;
+    border-radius: 22px;
+  }
+
+  .verify-card h1 {
+    font-size: 22px;
+  }
+
+  .verify-brand h2 {
+    font-size: 19px;
+  }
+}

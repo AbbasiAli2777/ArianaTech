@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تأیید شماره موبایل | راه نو</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="verify.css">
+</head>
+<body>
+  <main class="verify-page">
+    <div class="verify-decoration decoration-one"></div>
+    <div class="verify-decoration decoration-two"></div>
+    <div class="verify-decoration decoration-three"></div>
+
+    <section class="verify-card">
+      <a class="brand verify-brand" href="../Home%20Page/index.html">
+        <h2>تایید کد ورود</h2>
+      </a>
+
+      <div class="verify-art">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-center"><span>•••</span></div>
+        <i class="art-dot dot-a"></i>
+        <i class="art-dot dot-b"></i>
+      </div>
+
+      <h1>تأیید شماره موبایل</h1>
+      <p class="verify-intro">برای ادامه، کدی را که برای شماره زیر ارسال شده وارد کن.</p>
+      <div class="phone-number" dir="ltr">0912 *** ** 45</div>
+
+      <form id="verify-form">
+        <label for="verify-code">کد تأیید ۶ رقمی</label>
+        <input id="verify-code" class="verify-input" type="text"
+          inputmode="numeric" maxlength="6" autocomplete="one-time-code"
+          placeholder="------" dir="ltr">
+        <p class="verify-message" id="verify-message"></p>
+        <button class="btn btn-primary btn-block verify-button" type="submit">
+          تأیید و ادامه
+        </button>
+      </form>
+
+      <div class="timer-box">
+        <div class="timer-ring" id="timer-ring">
+          <span id="timer">02:00</span>
+        </div>
+        <div class="timer-copy">
+          <strong>زمان باقی‌مانده</strong>
+          <p>تا پایان اعتبار این کد</p>
+        </div>
+      </div>
+
+      <div class="resend-row">
+        <span>کدی دریافت نکردی؟</span>
+        <button id="resend-button" type="button" disabled>ارسال مجدد کد</button>
+      </div>
+
+      <a class="verify-back" href="create-account.html">بازگشت به ثبت‌نام</a>
+    </section>
+  </main>
+  <script src="verify.js"></script>
+</body>
+</html>
